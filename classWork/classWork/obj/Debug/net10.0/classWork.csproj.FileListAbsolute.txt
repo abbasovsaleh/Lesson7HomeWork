@@ -1,0 +1,14 @@
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/bin/Debug/net10.0/classWork
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/bin/Debug/net10.0/classWork.deps.json
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/bin/Debug/net10.0/classWork.runtimeconfig.json
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/bin/Debug/net10.0/classWork.dll
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/bin/Debug/net10.0/classWork.pdb
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/classWork.GeneratedMSBuildEditorConfig.editorconfig
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/classWork.AssemblyInfoInputs.cache
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/classWork.AssemblyInfo.cs
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/classWork.csproj.CoreCompileInputs.cache
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/classWork.dll
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/refint/classWork.dll
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/classWork.pdb
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/classWork.genruntimeconfig.cache
+/Users/salehabbasov/Desktop/Homework1/classWork/classWork/obj/Debug/net10.0/ref/classWork.dll

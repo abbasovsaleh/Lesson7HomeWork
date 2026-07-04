@@ -1,0 +1,14 @@
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/bin/Debug/net10.0/CodeAcademy
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/bin/Debug/net10.0/CodeAcademy.deps.json
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/bin/Debug/net10.0/CodeAcademy.runtimeconfig.json
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/bin/Debug/net10.0/CodeAcademy.dll
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/bin/Debug/net10.0/CodeAcademy.pdb
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/CodeAcademy.GeneratedMSBuildEditorConfig.editorconfig
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/CodeAcademy.AssemblyInfoInputs.cache
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/CodeAcademy.AssemblyInfo.cs
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/CodeAcademy.csproj.CoreCompileInputs.cache
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/CodeAcademy.dll
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/refint/CodeAcademy.dll
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/CodeAcademy.pdb
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/CodeAcademy.genruntimeconfig.cache
+/Users/salehabbasov/Desktop/Homework1/CodeAcademy/CodeAcademy/obj/Debug/net10.0/ref/CodeAcademy.dll
